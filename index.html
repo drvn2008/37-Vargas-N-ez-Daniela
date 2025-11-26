@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariposas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR (1) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">🦋 Mariposas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#especies">Especies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CAROUSEL -->
+    <section id="inicio" class="container mt-4">
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://mariposas.net/wp-content/uploads/2018/04/Habitat-de-las-Mariposas.jpg" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://wwflac.awsassets.panda.org/img/original/_dr10270_mariposa_monarca_wwf_telcel.jpg" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuqy2W94_9mtidMwhEMIWOQG9z7HVT-Utcx9e_oS6mldxBr0omnOn1VXjzJIrKOzbhPns&usqp=CAU" class="d-block w-100">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ESPECIES -->
+    <section id="especies" class="container mt-5">
+        <h2 class="text-center mb-4">Especies de Mariposas</h2>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp2fK6J3c4FMho2qzBKazCckG9yEQdzB7SyA&s" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Mariposa Monarca</h5>
+                        <p class="card-text">Posee el patrón de migración más evolucionado de todas las mariposas.</p>
+                        <button class="btn btn-primary" onclick="cargarInfo('La mariposa monarca puede viajar más de 4,000 km.')" data-bs-toggle="modal" data-bs-target="#infoModal">Más info</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNnxJlTWo9yjE0vRMF47eAy_zruphXl5tZmA&s" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Mariposa Morpho</h5>
+                        <p class="card-text">Son grandes y su color azul es debido a la refracción de luz.</p>
+                        <button class="btn btn-primary" onclick="cargarInfo('Las mariposas morpho brillan por la refracción de luz en sus alas.')" data-bs-toggle="modal" data-bs-target="#infoModal">Más info</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://cdn0.expertoanimal.com/es/posts/1/7/5/duende_oscuro_cupidus_minimus_24571_9_600.webp" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Duende oscuro</h5>
+                        <p class="card-text">Pequeñas mariposas frecuentemente vistas en praderas.</p>
+                        <button class="btn btn-primary" onclick="cargarInfo('Son polinizadoras importantes en ecosistemas europeos.')" data-bs-toggle="modal" data-bs-target="#infoModal">Más info</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="infoModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Información</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="contenidoModal"></div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="container mt-5">
+        <h2 class="text-center mb-4">Galería</h2>
+
+        <div class="row g-3">
+            <div class="col-md-3"><img class="img-fluid rounded shadow" style="width:100%; height:200px; object-fit:cover;" src="https://mariposas.net/wp-content/uploads/2018/04/Habitat-de-las-Mariposas.jpg"></div>
+
+            <div class="col-md-3"><img class="img-fluid rounded shadow" style="width:100%; height:200px; object-fit:cover;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu7XphYqeoqkVBPbSncbZR0eQ2c2NjlKa-1Q&s"></div>
+
+            <div class="col-md-3"><img class="img-fluid rounded shadow" style="width:100%; height:200px; object-fit:cover;" src="https://www.butterfliesandmoths.org/sites/default/files/bamona_images/leptotes-marina-awt-1_0.jpg"></div>
+
+            <div class="col-md-3"><img class="img-fluid rounded shadow" style="width:100%; height:200px; object-fit:cover;" src="https://cdn0.ecologiaverde.com/es/posts/3/7/0/gata_peluda_spilosoma_virginica_4073_1_600.webp"></div>
+        </div>
+    </section>
+
+    <!-- CONTACTO (FORMULARIO) -->
+    <section id="contacto" class="container mt-5 mb-5">
+        <h2 class="text-center">Contacto</h2>
+
+        <form class="mt-3" action="guardar.php" method="POST">
+            <div class="mb-3">
+                <label class="form-label">Nombre</label>
+                <input type="text" class="form-control" name="nombre" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Correo</label>
+                <input type="email" class="form-control" name="email" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Mensaje</label>
+                <textarea class="form-control" name="mensaje" rows="4" required></textarea>
+            </div>
+
+            <button class="btn btn-success">Enviar</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center p-3">
+        © 2025 Mundo de Mariposas
+    </footer>
+
+    <script>
+        function cargarInfo(texto) {
+            document.getElementById('contenidoModal').textContent = texto;
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
